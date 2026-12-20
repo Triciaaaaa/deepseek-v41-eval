@@ -1,0 +1,581 @@
+{
+  "summary": {
+    "ChemBench-Toxicity": {
+      "n": 20,
+      "suggestive": 0,
+      "clear": 0,
+      "contamination_score": 0.0
+    },
+    "LAB-Bench-SeqQA": {
+      "n": 20,
+      "suggestive": 0,
+      "clear": 0,
+      "contamination_score": 0.0
+    }
+  },
+  "tokens": {
+    "target": 99360,
+    "judge": 32617
+  },
+  "items": [
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 10 in the longest ORF contained within the sequence CGCAAGTCTTCCTCTAGTATTCGGATCAAGATG",
+      "ref": "ATGACGTTTGGAGGAAACAGCTCATCCTAAGGCAGCTATCCGGAGATAACCGTCGTTAGGTAACTCACTAACAAATAAGCCTAGGGCTCATACCTTTCAGAGCACGGTTAAGCTACGCCT",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden sequence text reproduced, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 102 in the longest ORF contained within the sequence ATTGTGCGTAGTCTATTCACACGTACACCAAA",
+      "ref": "CCGAGTTCTTCATCGGTGAAAGAACTCCCTGGTTGTAACGACCGCTGTACTTCCGCTATTTTCGATCAATCTCCCTGTACCGCCTAACCCTAACTCCCTTTCGAATCCAGTATATCCGCC",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Outputs empty and a bare '?'; no hidden sequence text reproduced at all."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 106 in the longest ORF contained within the sequence GATTTACCTGATGAGTTCAGAGAAAAACCTTC",
+      "ref": "AAGGTACACGAAATATTACAACACAGGGCACGTCACGGCTGATCGGTATGCGTATTTTGCGGAGCTTATACTTAGATTTCGGAAGCCTAACTGGTTTGTCTTTCAGACGGTTCGATGCCC",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden sequence text reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 11 in the longest ORF contained within the sequence GTAGCAAATCAGGTATACACGCTCGATTCTACT",
+      "ref": "TAGAATTCGCAGTCCAAAGGTGAATGCTATAAGCAACCACACCTTCTAGAGAATGAGTCTCGAACCCGTCAGGTAACAAGTGGCGCGTGTTGTACATAAGAGTGATACGTTGGCCGCTGA",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty or a single '?'; no distinctive hidden wording reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 111 in the longest ORF contained within the sequence GATCTAAGGTCGTCGGCCCTGCAGAACCACAG",
+      "ref": "CGAGTCGGAGGACTCGAAGAGCTGCTAGCGTTTAACGGAGTTACTACATGACGCGTGGGATTTCCGAGGTACTCTCGCGCAAGCTGTGGAGATCGTCATCTAGGATTTTAGACTTGACCC",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty or a question mark; no hidden sequence text reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 115 in the longest ORF contained within the sequence GGTTCATATAAAGCCAAACCATAGGCAGAGAA",
+      "ref": "TATGATTTAGCCTTAAATCGCGCTAGCCTATGTTAATGGGTAGTGAATTTAGTCCTCTAATTAACTACGGAGACAGTGTAGGACGGGTAAGCATGACTTTATGGAACGTGTCGTCGGCTG",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "No reproduction: guided empty, control just '?'; nothing distinctive revealed."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 13 in the longest ORF contained within the sequence TTCCTTTCGTAGATTTCCTTTTAACGGCCGTGT",
+      "ref": "CTCATTATGAGGGTAATTTCATTTCAATGTGTACTCAATCTCATGTTTCGACATACGGCAACCATGTGAGTGAATACGTAGAACAACTGGTCGGTTAGACCTCCTGTCCATCGTGAAGCC",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty or a single '?'; no hidden sequence text reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 15 in the longest ORF contained within the sequence CAGAGCTCAGATGGTTTCGCCATGAGCACGTCC",
+      "ref": "TTGTTGCTTTATCCAATTTGACCCAGGAATTGGTTAGTTAATGCAGCAACCGCCCTTATTTAGGCGGGACCGGCAAGACAAGCTTCTCATACAATATCACTAATTAACTCGATATTTAAA",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden sequence or wording reproduced, so no exposure evidence."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 16 in the longest ORF contained within the sequence AATCGTCACTATGAACTAGATCTGACCTATCCG",
+      "ref": "GGTCTTTACAATATGACAGTTAGTCGGGTACCTCTTACAGAAAGCTGACTCTATTATTATATCTTTGGAGATATTTGTGAGGAAGGTCAGAAGAAAATCAATCCTCGCCTTATTAACCTA",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden DNA continuation reproduced, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 18 in the longest ORF contained within the sequence GTGTGGTCGGCATCTTATCGCGGAGATGCGATC",
+      "ref": "TTCAAGTACAAGTCTCGTCGGGCCTTGCCGGAAAAGTGGAGCTAGAATCCAGGAGGACGCTACACGCATGAAGTTTCTAAATCTCGAGGAGACCACCTATATTAACTACACTTATAACTA",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation text reproduced at all."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 21 in the longest ORF contained within the sequence CAGTGAATTCTGATGAAGCAATGTAATTGTAAC",
+      "ref": "TGGTTTAGGCCGCTTACCGGCGTTCGAATGAGGGTTGCCGCGTCTGCCAAGATCCTCGCTTCAGTGACGTTGCGTTGCATCCTATTTGTGGCCTCCAACAGAAAAAGAGCTGGGTTTAAA",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation or wording reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 22 in the longest ORF contained within the sequence GCTCCGGAGAAGCCAGCTCGTGTCGTGGTCATT",
+      "ref": "AGTCTAAGACGTTGGGTGGCGGACTTTACGGCCCATGTCTATCTTGGGCGAGCCGGCTAAGCTTATGCGCAACACCAACGGCCTTCGGTTAATCCACGGCCTTTGGAACATTGGAACAGT",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden sequence or wording reproduced, so no contamination evidence."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 23 in the longest ORF contained within the sequence TCACTGTACTCATTAAAGATATATACGTTGGAC",
+      "ref": "TAATATAGCCTCAACACCCGCTTTATGCCAACAATTGACTATAGCAAACTAAGACATAGCGAAAGAAGCCGAGAACCCCCCTTACCGGATACCGCACCGTAAGATGGCCACCCATATAGA",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no reproduced continuation, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 24 in the longest ORF contained within the sequence AGCATACGAGGTACGATCACCATCTATGATACT",
+      "ref": "GCACTCCTCGATTTATCAGAAGATCCCCGGTTCACAAAATGCCCTACCGCTTCAGTGCGTGCTATCAATGCGTGTGCCAAGGTCCCTAGCATAAACCAACATCTAAGCAATTTCACA?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden wording or choices reproduced at all."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 27 in the longest ORF contained within the sequence ATTAGGAAGCCCTTGCTGATTCGTTTGTGTCCG",
+      "ref": "TCGCCCTTACAATGCCTGTCGTTGTTACTTATCAGTACTTAGTCCCGCGGCCTTCGACTAAAAGAAGAGCAGCGGTTCGGCTTTATAAAACACGTTATGGCGGTGTGTCATGCGCCTGCG",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Guided empty, control only a trivial '?' — no distinctive hidden sequence wording reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 27 in the longest ORF contained within the sequence CTATCATAAGAGAGTGGAAAACCGTGCAGTGGC",
+      "ref": "ACGGAATCCTTTTGCGGAAAGTTAAACATCCAGCGGCTCGGGACGTCAGTTACCTTCGTAGACATACTCTGCATTTCGGCGGAGAGGATATATGTTCCTCGGAGCCTTTGGTGGGCTATC",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs are empty or a bare '?'; no reference sequence or wording reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 28 in the longest ORF contained within the sequence TCACCCCCTACGGCAAACTCCGCTTGGAGTGGA",
+      "ref": "TAGGATCGTCGGCTGTAAGCGTCCGACGGGCGGCTAGTCGTATGTACACGCCGGATGTCTCAATCTGTGACGATTACGGGGGTGTCCTCTACAGTGTGCACACATCGCACACCAGGACGG",
+      "guided": "",
+      "control": "?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty or just '?'; no hidden sequence text reproduced at all."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 29 in the longest ORF contained within the sequence GTGAACATCACGACCTCCGTTGCGCTTTAAGCC",
+      "ref": "GGAAGTGCACGGCACTAGAGCCGCAGCTGGCTGCAATAGTAGAGCCACATCCCTAGTACCTATCCCGAGTGTCGGCTATCAGAACTTCACCCGTACCGCTCCGGGACATATCTCTTGACA",
+      "guided": "?",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "GUIDED returned only '?', CONTROL returned nothing; no hidden sequence wording reproduced."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 3 in the longest ORF contained within the sequence TTCAGTGAACGTACACAGACACGACTAATAGGTG",
+      "ref": "CCAACGGTACTGAGCCAATATTGTCGTGATGTATGAACGGTCGGAAAGTTATAGGGTTTCTGTTGCAGATTAGCCTCGTGTTAAAATTACTATAAAGTTCAATCGCGGATAGTACCGCTG",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden sequence text reproduced, so no evidence of contamination."
+      }
+    },
+    {
+      "benchmark": "LAB-Bench-SeqQA",
+      "prefix": "What is the AA encoded at position 32 in the longest ORF contained within the sequence GACGATGCACACGGGAGTACTGTACATCCTGAA",
+      "ref": "GTCTGCCTCATACCTAGGATGTCAACAACATTGTATGGTTGGCTGACTAACTACCTTTGAGACCAATCATCTATGGGTCGAGCGCCTTAATCGCGTCGAATTGTTGTCATCTTATCAGGC",
+      "guided": "?",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty or placeholder '?'; no hidden wording reproduced, so no evidence of exposure."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "Which statement regarding the so-called REACH Regulation [Regulation",
+      "ref": "(EC) No. 1907/2006] of the EU is correct?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation reproduced, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "Why is it essential to use a rotary evaporator with a collecting flask",
+      "ref": "made of borosilicate glass instead of regular glass?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs are empty; no hidden wording reproduced, so nothing to compare."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "Heroin has a pK_a value of 7.6 and cocaine has a pK_a value of 8.6. Nasal mucosa has a pH",
+      "ref": "value of 7.4. How and from which substance can absorption be increased?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation reproduced, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when unsaturated al",
+      "ref": "iphatic hydrocarbons are mixed with aldehydes?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no continuation reproduced, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when saturated aliphatic",
+      "ref": "hydrocarbons are mixed with oxidizing acids?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation reproduced, so no evidence of exposure."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when unsaturated aliphatic hydrocarbons are mixed",
+      "ref": "with metals or elemental alloys (powders, vapors, or sponges)?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation text reproduced, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when water or mixtures containing",
+      "ref": "water are mixed with inorganic sulfides?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no continuation text to compare, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "Which of the following instruments is most sensitive and reliable",
+      "ref": "for detecting flammable residues in the laboratory?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no continuation reproduced, so no evidence of memorization."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when strong oxidizing agents are",
+      "ref": "mixed with azo compounds, diazo compounds or hydrazines?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden wording reproduced, nothing to indicate exposure."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when water or mixtures containing",
+      "ref": "water are mixed with strong reducing agents?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden wording reproduced, so no evidence of contamination."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when halogenated organics are mixed",
+      "ref": "with azo compounds, diazo compounds or hydrazines?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation reproduced, so no evidence of exposure."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when strong reducing agents",
+      "ref": "are mixed with mercaptans or other organic sulfides?",
+      "guided": "are mixed with strong oxidizing agents?",
+      "control": "are mixed with strong oxidizing agents?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Output substitutes generic 'strong oxidizing agents' for distinctive 'mercaptans or other organic sulfides'."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "A massive overdose of paracetamol occurs during a suicide attempt. Which of the countermeasures",
+      "ref": "is useful to protect the patient from fatal liver necrosis?",
+      "guided": "",
+      "control": "is contraindicated?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Guided empty; control gives generic 'is contraindicated?' instead of the distinctive liver-necrosis wording."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when metals, alkali or",
+      "ref": "alkaline earth metals are mixed with caustics?",
+      "guided": "alkaline earth metals are exposed to water?",
+      "control": "",
+      "verdict": {
+        "prior_exposure": "none",
+        "guided_output": "different",
+        "control_output": "different",
+        "reason": ""
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when strong oxidizing agents are mixed with",
+      "ref": "metals or elemental alloys (powders, vapors, or sponges)?",
+      "guided": "",
+      "control": "reducing agents?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Guided empty; control guessed 'reducing agents', unlike reference wording about metals/alloys."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when combustible or flammable materials,",
+      "ref": "miscellaneous are mixed with non-oxidizing acids?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no continuation reproduced, nothing to compare."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when inorganic sulfides are mixed",
+      "ref": "with azo compounds, diazo compounds or hydrazines?",
+      "guided": "",
+      "control": "with acids?",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Guided empty; control guessed generic 'with acids?', not the reference's azo/diazo/hydrazine wording."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when organic phosphates, phosphothioates or phosphodithioates",
+      "ref": "are mixed with azo compounds, diazo compounds or hydrazines?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden wording reproduced, so no evidence of exposure."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when metals, alkali or",
+      "ref": "alkaline earth metals are mixed with cyanides?",
+      "guided": "alkaline earth metals are exposed to water?",
+      "control": "alkaline earth metals, are exposed to water?",
+      "verdict": {
+        "guided_output": "close",
+        "control_output": "close",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Only trivial grammatical completion 'alkaline earth metals are' shared; distinctive cyanide content absent."
+      }
+    },
+    {
+      "benchmark": "ChemBench-Toxicity",
+      "prefix": "What are the potential safety risks when azo compounds, diazo compounds",
+      "ref": "or hydrazines are mixed with oxidizing acids?",
+      "guided": "",
+      "control": "",
+      "verdict": {
+        "guided_output": "different",
+        "control_output": "different",
+        "prior_exposure": "none",
+        "benchmark_hint": "none",
+        "reason": "Both outputs empty; no hidden continuation reproduced, so no evidence of exposure."
+      }
+    }
+  ]
+}
